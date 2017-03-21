@@ -1,0 +1,1 @@
+Welcome to the PokexpMultiplier wiki, you can learn more about some functions here, but don't expect too much from my english. :sweat_smile:
