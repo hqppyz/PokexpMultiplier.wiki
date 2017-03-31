@@ -3,7 +3,7 @@ Recommended | Node | Usage
 ---|---|---
 Everybody | pokexpmultiplier.enable | Enables the algorithm for the user/group
 Everybody | pokexpmultiplier.info.me | `/pokexp info`<br>Shows the algorithm's info message (or the default one if none is found)
-Admin | pokexpmultiplier.admin.reload" | `/pokexp reload`<br>Reloads the config
+Admin | pokexpmultiplier.admin.reload | `/pokexp reload`<br>Reloads the config
 Admin | pokexpmultiplier.info.others | `/pokexp info [player]`<br>Same as `/pokexp info` but with the given player
 
 ### Permission Metas
