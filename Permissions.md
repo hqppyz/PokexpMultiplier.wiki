@@ -13,3 +13,9 @@ Meta | Example | Usage
 ---|---|---
 pokexp_value | 3.5, 1, 0.5 | Gives the user/group a custom value which would be used in the algorithm (`#VALUE`)
 pokexp_algorithm | multiplier, no_exp | Gives the user/group a custom value which will be used when gaining experience
+
+Plugin | Info | Command
+---|---|---
+PermissionsEx | [Wiki](https://github.com/PEXPlugins/PermissionsEx/wiki/Commands)<br>(search for "option") | `/pex user <user> set <meta> <value>`<br>`/pex group <group> set <meta> <value>`
+LuckPerms | [Wiki](https://github.com/lucko/LuckPerms/wiki/Command-Usage#meta---lp-user-user-meta---lp-group-group-meta-) | `/lp user <user> meta set <meta> <value>`<br>`/lp group <group> meta set <meta> <value>`
+PermissionManager | [Wiki](https://permissionmanager.readme.io/docs/set-an-option) | `/pm user <user> set option <meta> <value>`<br>`/pm group <group> set option <meta> <value>`
