@@ -2,8 +2,8 @@ You can create your personal algorithm in a very simple way.
 <br><br>It starts with your algorithm's name
 
         "yourAlgorithm" {
-Then there is the mathematical expression which will modify the pokémon's experience. You can use these values along with the [placeholders](https://github.com/happyzleaf/PokexpMultiplier/wiki/Placeholders):
-<br>#PLAYER, #POKEMON_EXP. (You can even suggest others as [pull requests](https://github.com/happyzleaf/PokexpMultiplier/pulls)).<br>
+Then there is the mathematical expression which will modify the pokémon's experience. You can use these values:
+<br>#PLAYER, #POKEMON_EXP (along with the [placeholders](https://github.com/happyzleaf/PokexpMultiplier/wiki/Placeholders)). (You can even suggest others as [pull requests](https://github.com/happyzleaf/PokexpMultiplier/pulls)).<br>
 You can even use a #VALUE that would change from player to player.
 <br><br>Now, let's create an algorithm that multiplies the experience for the #VALUE of the player, but then it removes 300
 
