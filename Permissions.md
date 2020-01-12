@@ -17,6 +17,6 @@ pokexp_algorithm | multiplier, no_exp | Gives the user/group a custom algorithm 
 
 Plugin | Info | Command(s)
 ---|---|---
-LuckPerms **recommended** | [Wiki](https://github.com/lucko/LuckPerms/wiki/Command-Usage#meta---lp-user-user-meta---lp-group-group-meta-) | `/lp user <user> meta set <meta> <value>`<br>`/lp group <group> meta set <meta> <value>`
+LuckPerms | [Wiki](https://github.com/lucko/LuckPerms/wiki/Command-Usage#meta---lp-user-user-meta---lp-group-group-meta-) | `/lp user <user> meta set <meta> <value>`<br>`/lp group <group> meta set <meta> <value>`
 PermissionsEx | [Wiki](https://github.com/PEXPlugins/PermissionsEx/wiki/Commands)<br>(search for "option") | `/pex user <user> set <meta> <value>`<br>`/pex group <group> set <meta> <value>`
 PermissionManager | [Wiki](https://permissionmanager.readme.io/docs/set-an-option) | `/pm user <user> set option <meta> <value>`<br>`/pm group <group> set option <meta> <value>`
