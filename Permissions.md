@@ -12,8 +12,8 @@ Metas are used to set a different algorithm/value per player
 
 Meta | Example | Usage
 ---|---|---
-pokexp_value | 3.5, 1, 0.5 | Gives the user/group a custom value which would be used in the algorithm (`#VALUE`)
-pokexp_algorithm | multiplier, no_exp | Gives the user/group a custom algorithm which will be used to calculate the experience
+`pokexp_value` | `3.5`, `1`, `0.5` | Gives the user/group a custom value which would be used in the algorithm (`#VALUE`)
+`pokexp_algorithm` | `multiplier`, `no_exp` | Gives the user/group a custom algorithm which will be used to calculate the experience
 
 Plugin | Info | Command(s)
 ---|---|---
